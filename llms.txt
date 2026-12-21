@@ -1,0 +1,22 @@
+# Five Widget
+
+> Five is a photo widget for your closest friends: send a photo and it appears on their home screen.
+
+Five is a free app for iPhone and Android. You make a private album, invite your partner, family or closest friends with a link (up to 15 people), and every photo anyone sends to it appears in the Five widget on everyone's home screen. Each photo has its own chat. Every photo you send is also kept on your phone in a photo calendar, and a month or any dates can be shared as a collage image or a photo dump video. No ads, followers or public profiles.
+
+- [App Store](https://apps.apple.com/app/id6830048156)
+- [Google Play](https://play.google.com/store/apps/details?id=com.dcray.window)
+
+## Help
+
+- [How to add a photo widget to your iPhone Home Screen](https://fivewidget.com/help/add-photo-widget-iphone.html)
+- [How to add a photo widget to your Android home screen](https://fivewidget.com/help/add-photo-widget-android.html)
+- [How to share photos straight to a friend’s home screen](https://fivewidget.com/help/share-photos-to-friends-home-screen.html)
+- [Photo widget not updating? How to fix it](https://fivewidget.com/help/photo-widget-not-updating.html)
+- [A private photo widget for couples, families and close friends](https://fivewidget.com/help/private-photo-widget-couples-families-friends.html)
+
+## Policies
+
+- [Privacy Policy](https://fivewidget.com/privacy.html)
+- [Terms of Use](https://fivewidget.com/terms.html)
+- [Delete Account](https://fivewidget.com/delete-account.html)

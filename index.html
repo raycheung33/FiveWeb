@@ -3,8 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Five Widget</title>
-<meta name="description" content="Five puts your photos on your best friends' home screens. Send photos straight to their widget, chat under every photo, and keep a private photo diary on your phone.">
+<title>Five: Photo Widget for Friends – iPhone and Android</title>
+<meta name="description" content="Five is a photo widget for your closest friends: send a photo and it appears on their home screen. Private albums for couples, families and close friends, a chat under every photo, and a photo diary on your phone. Free on iPhone and Android.">
+<link rel="canonical" href="https://fivewidget.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Five Widget">
+<meta property="og:title" content="Five: Photo Widget for Friends">
+<meta property="og:description" content="Five is a photo widget for your closest friends: send a photo and it appears on their home screen.">
+<meta property="og:url" content="https://fivewidget.com/">
+<meta property="og:image" content="https://fivewidget.com/images/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6830048156">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "Five Widget",
+ "alternateName": "Five",
+ "description": "Five is a photo widget for your closest friends: send a photo and it appears on their home screen.",
+ "url": "https://fivewidget.com/",
+ "image": "https://fivewidget.com/images/og.jpg",
+ "applicationCategory": "SocialNetworkingApplication",
+ "operatingSystem": "iOS, Android",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ },
+ "downloadUrl": [
+  "https://apps.apple.com/app/id6830048156",
+  "https://play.google.com/store/apps/details?id=com.dcray.window"
+ ],
+ "sameAs": [
+  "https://apps.apple.com/app/id6830048156",
+  "https://play.google.com/store/apps/details?id=com.dcray.window"
+ ]
+}
+</script>
 <style>
   /* Same palette and font stack as the other pages, so they read as one site.
      The app's own colours: its yellow behind, its purple on top. */
@@ -61,6 +96,9 @@
   .btn:hover { opacity: .9; }
   .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
   .fallback { color: var(--muted); font-size: .9rem; margin: 1rem 0 0; }
+  .stores { display: flex; gap: .75rem; flex-wrap: wrap; justify-content: center; margin: 0 0 1rem; }
+  .stores .btn { flex: 1 1 12rem; text-align: center; }
+  .help a { display: block; margin: 0 0 .5rem; }
   footer {
     margin-top: 4rem; padding-top: 1.5rem;
     border-top: 1px solid var(--rule);
@@ -74,38 +112,55 @@
 
   <h1>Five Widget</h1>
 
-  <p class="lead">Five puts your photos right on your best friends’ home
-  screens. No feeds to scroll and no followers, just the people you’re closest
-  to, seeing your day as it happens.</p>
+  <p class="lead">Five is a photo widget for your closest friends: send a photo and it appears on their home screen. No feeds to scroll and no followers, just the people
+  you’re closest to, seeing your day as it happens.</p>
+
+  <div class="stores">
+    <a class="btn" href="https://apps.apple.com/app/id6830048156">Download on the App Store</a>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.dcray.window&referrer=utm_source%3Dfivewidget.com%26utm_medium%3Dwebsite%26utm_campaign%3Dhome">Get it on Google Play</a>
+  </div>
 
   <h2>Send photos to your friends’ home screens</h2>
 
-  <p>Snap a photo, add a note, and it shows up in the Five widget on your
-  friends’ phones. Their latest photo is on your home screen too, every time
-  you unlock your phone.</p>
+  <p>Make a private album for your partner, your family or your closest
+  friends, and invite them with a link. Snap a photo, add a note, and it shows
+  up in the Five photo widget on everyone’s home screen. Their latest photo is
+  on yours too, every time you unlock your phone.</p>
 
   <h2>Tap the widget, start chatting</h2>
 
   <p>Tap a photo on your home screen to reply. Every photo gets its own chat,
   so conversations stay with the moment they’re about. Send a message, an emoji,
-  or a reply to the whole group.</p>
+  or a reply to the whole album.</p>
 
   <h2>Every day, kept on your phone</h2>
 
   <p>Every photo you take is kept on your phone in a calendar, one day at a
   time, with your friends’ favourite emoji stuck on like stickers. Look back at
-  any day, or share a recap of your whole month as one image.</p>
+  any day, or share a month as one picture or a photo dump video.</p>
 
-  <p>Five is on iPhone and Android.</p>
+  <p>Five is free on iPhone and Android.</p>
+
+  <h2>Help</h2>
+
+  <div class="help">
+    <a href="/help/add-photo-widget-iphone.html">How to add a photo widget to your iPhone Home Screen</a>
+    <a href="/help/add-photo-widget-android.html">How to add a photo widget to your Android home screen</a>
+    <a href="/help/share-photos-to-friends-home-screen.html">How to share photos straight to a friend’s home screen</a>
+    <a href="/help/photo-widget-not-updating.html">Photo widget not updating? How to fix it</a>
+    <a href="/help/private-photo-widget-couples-families-friends.html">A private photo widget for couples, families and close friends</a>
+  </div>
 
   <div class="cta">
+{stores}
+
     <a class="btn" href="mailto:hello@fivewidget.com?subject=Five%20feedback">Send feedback</a>
 
     <p class="fallback">Or write to
     <a href="mailto:hello@fivewidget.com">hello@fivewidget.com</a></p>
   </div>
 
-  <footer><a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms of Use</a> · <a href="/delete-account.html">Delete Account</a></footer>
+  <footer><a href="/help/">Help</a> · <a href="/privacy.html">Privacy Policy</a> · <a href="/terms.html">Terms of Use</a> · <a href="/delete-account.html">Delete Account</a></footer>
 
 </main>
 </body>
